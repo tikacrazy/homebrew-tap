@@ -1,8 +1,9 @@
 # Homebrew tap for Tika Crazy's apps
 
 ```bash
-brew install --cask tikacrazy/tap/taskline
-brew install --cask tikacrazy/tap/menuline
+brew tap tikacrazy/tap
+brew trust tikacrazy/tap        # newer Homebrew versions ask you to trust third-party taps once
+brew install --cask taskline menuline
 ```
 
 | App | What it does |
