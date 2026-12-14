@@ -3,16 +3,17 @@
 ```bash
 brew tap tikacrazy/tap
 brew trust tikacrazy/tap        # newer Homebrew versions ask you to trust third-party taps once
-brew install --cask taskline menuline
+brew install --cask taskline menuline crispline
 ```
 
 | App | What it does |
 |---|---|
 | [Taskline](https://github.com/tikacrazy/taskline) | A Windows-style taskbar for macOS |
 | [Menuline](https://github.com/tikacrazy/menuline) | Hide the menu bar icons you don't need |
+| [Crispline](https://github.com/tikacrazy/crispline) | Sharp HiDPI text on external displays |
 
-Update with `brew upgrade --cask taskline menuline`.
+Update with `brew upgrade --cask taskline menuline crispline`.
 
 **Note:** these apps are free and not notarized by Apple. The casks remove the quarantine flag after installing so macOS opens them without the "can't verify the developer" warning. If you prefer to approve them yourself, download them from the GitHub releases instead.
 
-For maintainers: after publishing a release, run `./update.sh taskline` (or `menuline`) and commit.
+For maintainers: after publishing a release, run `./update.sh taskline` (or `menuline`, `crispline`) and commit.
