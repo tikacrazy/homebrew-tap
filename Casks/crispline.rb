@@ -1,6 +1,6 @@
 cask "crispline" do
-  version "1.1.1"
-  sha256 "476effb2637a35e6790aafb08419e11482f0c12fafdf6cbffd8a77e903d5c040"
+  version "1.1.2"
+  sha256 "8f6966297fb96305eb606c1a20b50bc4efccb28c89759ebfe5f0921e3ba4f722"
 
   url "https://github.com/tikacrazy/crispline/releases/download/v#{version}/Crispline-#{version}.zip"
   name "Crispline"

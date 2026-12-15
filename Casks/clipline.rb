@@ -1,6 +1,6 @@
 cask "clipline" do
-  version "1.0.0"
-  sha256 "5dcda681def9b725395ba7c08f7847a6e42ccc3d32104d18958b20f8f01f1cdd"
+  version "1.0.1"
+  sha256 "4f9d09fe10c0a7fd736c958bdc4aef6d24f69a813310f240e9a9a0becac2da1a"
 
   url "https://github.com/tikacrazy/clipline/releases/download/v#{version}/Clipline-#{version}.zip"
   name "Clipline"

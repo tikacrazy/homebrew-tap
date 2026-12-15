@@ -1,6 +1,6 @@
 cask "taskline" do
-  version "1.1.3"
-  sha256 "575d06ab72423d1ae26b659d71d0325be66380c81ee4f239e9f5319045a48b8c"
+  version "1.1.4"
+  sha256 "ae2512f5217647f4716863a662f9ebd4f0e0d351318dfa8e931792d457e24ddd"
 
   url "https://github.com/tikacrazy/taskline/releases/download/v#{version}/Taskline-#{version}.zip"
   name "Taskline"

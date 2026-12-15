@@ -1,6 +1,6 @@
 cask "shotline" do
-  version "1.1.0"
-  sha256 "8d8f938aeaebb82ddc4e482d4a8e0810e469d020d5ac7882acaba9cdd4c5bef6"
+  version "1.1.1"
+  sha256 "6b161b0d5b469ae660995ae3b254d93714f368093c677c624f83a1aab2a1273e"
 
   url "https://github.com/tikacrazy/shotline/releases/download/v#{version}/Shotline-#{version}.zip"
   name "Shotline"
