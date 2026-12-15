@@ -1,10 +1,10 @@
 cask "crispline" do
-  version "1.0.0"
-  sha256 "620578c8816a4d3253bf8de41486370b61c596d1fdd6e592e2cb863184300399"
+  version "1.1.0"
+  sha256 "3db5a8eea440063b1f1eb4ede5bfcdd777171873276c2e0e979ad5b01720af72"
 
   url "https://github.com/tikacrazy/crispline/releases/download/v#{version}/Crispline-#{version}.zip"
   name "Crispline"
-  desc "HiDPI for external displays"
+  desc "HiDPI and brightness control for external displays"
   homepage "https://github.com/tikacrazy/crispline"
 
   livecheck do
