@@ -1,6 +1,6 @@
 #!/bin/bash
 # Points a cask at an app's latest GitHub release and fills in its checksum.
-# Usage: ./update.sh taskline   (or menuline)
+# Usage: ./update.sh taskline   (or menuline, crispline, clipline, shotline)
 set -euo pipefail
 cd "$(dirname "$0")"
 APP="$1"
