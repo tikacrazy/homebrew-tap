@@ -1,6 +1,6 @@
 cask "menuline" do
-  version "1.1.2"
-  sha256 "4e69891ba78c00e6c02e5706cb5f72ced94e06248514d344cc6c58d23b756dec"
+  version "1.1.3"
+  sha256 "e2a5daa000e22efcf8bb87927f8ccb20de29b5eff4a50aaa26228d507020de4e"
 
   url "https://github.com/tikacrazy/menuline/releases/download/v#{version}/Menuline-#{version}.zip"
   name "Menuline"
