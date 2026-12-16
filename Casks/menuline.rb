@@ -12,7 +12,7 @@ cask "menuline" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Menuline.app"
 
@@ -25,7 +25,5 @@ cask "menuline" do
 
   uninstall quit: "io.github.tikacrazy.menuline"
 
-  zap trash: [
-    "~/Library/Preferences/io.github.tikacrazy.menuline.plist",
-  ]
+  zap trash: "~/Library/Preferences/io.github.tikacrazy.menuline.plist"
 end

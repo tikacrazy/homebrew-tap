@@ -12,7 +12,7 @@ cask "shotline" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Shotline.app"
 
@@ -25,7 +25,5 @@ cask "shotline" do
 
   uninstall quit: "io.github.tikacrazy.shotline"
 
-  zap trash: [
-    "~/Library/Preferences/io.github.tikacrazy.shotline.plist",
-  ]
+  zap trash: "~/Library/Preferences/io.github.tikacrazy.shotline.plist"
 end

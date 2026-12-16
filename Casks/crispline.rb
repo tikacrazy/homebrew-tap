@@ -13,7 +13,7 @@ cask "crispline" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Crispline.app"
 
@@ -26,7 +26,5 @@ cask "crispline" do
 
   uninstall quit: "io.github.tikacrazy.crispline"
 
-  zap trash: [
-    "~/Library/Preferences/io.github.tikacrazy.crispline.plist",
-  ]
+  zap trash: "~/Library/Preferences/io.github.tikacrazy.crispline.plist"
 end
