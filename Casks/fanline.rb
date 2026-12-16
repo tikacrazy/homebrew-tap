@@ -1,6 +1,6 @@
 cask "fanline" do
-  version "1.0.1"
-  sha256 "188006951fd63137ff326c2f1b90d0184c7300a22f08600630027836becdb88c"
+  version "1.0.2"
+  sha256 "e5988f5805b89221da22414bbd8159988c91393ab19a94a4ac602ba23de418c2"
 
   url "https://github.com/tikacrazy/fanline/releases/download/v#{version}/Fanline-#{version}.zip"
   name "Fanline"
