@@ -4,7 +4,7 @@ cask "fanline" do
 
   url "https://github.com/tikacrazy/fanline/releases/download/v#{version}/Fanline-#{version}.zip"
   name "Fanline"
-  desc "Temperatures and fan control in your Mac menu bar"
+  desc "Temperatures and fan control in the menu bar"
   homepage "https://github.com/tikacrazy/fanline"
 
   livecheck do
@@ -23,14 +23,12 @@ cask "fanline" do
                    args: ["-dr", "com.apple.quarantine", "#{appdir}/Fanline.app"]
   end
 
-  uninstall quit:      "io.github.tikacrazy.fanline",
-            launchctl: "io.github.tikacrazy.fanline.helper",
+  uninstall launchctl: "io.github.tikacrazy.fanline.helper",
+            quit:      "io.github.tikacrazy.fanline",
             delete:    [
-              "/Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper",
               "/Library/LaunchDaemons/io.github.tikacrazy.fanline.helper.plist",
+              "/Library/PrivilegedHelperTools/io.github.tikacrazy.fanline.helper",
             ]
 
-  zap trash: [
-    "~/Library/Preferences/io.github.tikacrazy.fanline.plist",
-  ]
+  zap trash: "~/Library/Preferences/io.github.tikacrazy.fanline.plist"
 end
