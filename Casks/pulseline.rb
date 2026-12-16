@@ -1,6 +1,6 @@
 cask "pulseline" do
-  version "1.0.0"
-  sha256 "fcd3899a4d5ea2fab5ab7eee55903ced2ea39efc969da0b03b80f32373c9b345"
+  version "1.0.1"
+  sha256 "9cdf1f6a10e6c0da93d2b220364c1ceb7244e3c108dae0fb81f7082dfa906e35"
 
   url "https://github.com/tikacrazy/pulseline/releases/download/v#{version}/Pulseline-#{version}.zip"
   name "Pulseline"
